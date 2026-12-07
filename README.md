@@ -137,8 +137,6 @@ Choose an option from the menu:
 ## 📂 Project Structure
 
 ```text
-Pattern-Generator-Number-Analyzer/
-│
 ├── main.py
 └── README.md
 ```
