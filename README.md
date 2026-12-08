@@ -10,7 +10,7 @@ This project demonstrates fundamental Python programming concepts through a simp
 
 **Watch the complete project demonstration below:**
 
-▶️ [CLICK HERE TO WATCH THE PROJECT VIDEO](PASTE_YOUR_VIDEO_LINK_HERE)
+▶️ [CLICK HERE TO WATCH THE PROJECT VIDEO]([PASTE_YOUR_VIDEO_LINK_HERE](https://drive.google.com/drive/folders/1YufDUtyBGHdR_t4rH7HidCoBmOnIo2N7?usp=sharing)
 
 *Replace the link above with your YouTube or Google Drive video URL.*
 
@@ -137,7 +137,7 @@ Choose an option from the menu:
 ## 📂 Project Structure
 
 ```text
-├── main.py
+├── PR. 2 Logix box .py
 └── README.md
 ```
 
