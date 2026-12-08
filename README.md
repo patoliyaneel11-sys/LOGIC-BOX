@@ -137,7 +137,7 @@ Choose an option from the menu:
 ## 📂 Project Structure
 
 ```text
-├── PR. 2 Logix box .py
+├── Logix box .py
 └── README.md
 ```
 
